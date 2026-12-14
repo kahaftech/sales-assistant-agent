@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Access Kahaf Sales Assistant fields and run the agent.</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>Kahaf Sales Assistant Agent</label>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>Opportunity.Kahaf_Agent_Status__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>Opportunity.Kahaf_Pre_Call_Brief__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <classAccesses>
+        <apexClass>KahafSalesAssistantInvocable</apexClass>
+        <enabled>true</enabled>
+    </classAccesses>
+    <classAccesses>
+        <apexClass>KahafSalesAssistantService</apexClass>
+        <enabled>true</enabled>
+    </classAccesses>
+    <classAccesses>
+        <apexClass>KahafSalesAssistantQueueable</apexClass>
+        <enabled>true</enabled>
+    </classAccesses>
+</PermissionSet>

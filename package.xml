@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <types>
+        <members>*</members>
+        <name>ApexClass</name>
+    </types>
+    <types>
+        <members>Opportunity.Kahaf_Pre_Call_Brief__c</members>
+        <members>Opportunity.Kahaf_Agent_Status__c</members>
+        <name>CustomField</name>
+    </types>
+    <types>
+        <members>Kahaf_Agent_Setting__mdt</members>
+        <name>CustomObject</name>
+    </types>
+    <types>
+        <members>*</members>
+        <name>CustomMetadata</name>
+    </types>
+    <types>
+        <members>Kahaf_Sales_Assistant_Agent</members>
+        <name>PermissionSet</name>
+    </types>
+    <version>62.0</version>
+</Package>
